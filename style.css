@@ -360,6 +360,21 @@ em { font-style: normal; background: var(--grad); -webkit-background-clip: text;
 .edu__prev h4 { font-family: 'Space Grotesk'; font-size: 20px; font-weight: 600; margin: 4px 0; }
 .edu__prev p { color: var(--muted); font-size: 15px; }
 
+.v-vision { background: radial-gradient(circle at 50% 50%, rgba(34,211,238,.16), transparent 70%); }
+.hud { position: relative; width: 78%; max-width: 340px; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden;
+  border: 1px solid rgba(34,211,238,.35); box-shadow: 0 20px 50px -20px rgba(34,211,238,.5);
+  background: linear-gradient(180deg, rgba(56,189,248,.18) 0 48%, rgba(100,116,139,.22) 48% 100%), rgba(10,12,22,.85); }
+.hud__box { position: absolute; border: 2px solid; border-radius: 4px; animation: hudPulse 2.4s ease-in-out infinite; }
+.hud__box b { position: absolute; top: -18px; left: -2px; font: 600 9px/1 'JetBrains Mono', monospace; padding: 3px 5px; border-radius: 3px; color: #05060a; white-space: nowrap; }
+.hud__box--a { left: 10%; top: 52%; width: 30%; height: 28%; border-color: #22d3ee; } .hud__box--a b { background: #22d3ee; }
+.hud__box--b { left: 66%; top: 18%; width: 16%; height: 26%; border-color: #f472b6; animation-delay: -.8s; } .hud__box--b b { background: #f472b6; }
+.hud__box--c { left: 50%; top: 46%; width: 11%; height: 38%; border-color: #a78bfa; animation-delay: -1.6s; } .hud__box--c b { background: #a78bfa; }
+.hud__scan { position: absolute; left: 0; right: 0; height: 40%; top: -40%; background: linear-gradient(180deg, transparent, rgba(34,211,238,.28) 90%, rgba(165,243,252,.9)); animation: hudScan 3s linear infinite; mix-blend-mode: screen; }
+.hud__c { position: absolute; width: 14px; height: 14px; border: 2px solid #22d3ee; }
+.hud__c--tl { top: 7px; left: 7px; border-right: 0; border-bottom: 0; } .hud__c--tr { top: 7px; right: 7px; border-left: 0; border-bottom: 0; }
+.hud__c--bl { bottom: 7px; left: 7px; border-right: 0; border-top: 0; } .hud__c--br { bottom: 7px; right: 7px; border-left: 0; border-top: 0; }
+@keyframes hudScan { to { top: 100%; } }
+@keyframes hudPulse { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
 .v-web { background: radial-gradient(circle at 50% 50%, rgba(34,211,238,.14), transparent 70%); }
 .browser { width: 78%; max-width: 360px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,.14); background: rgba(10,12,22,.8); box-shadow: 0 20px 50px -20px rgba(34,211,238,.4); }
 .browser__bar { display: flex; align-items: center; gap: 6px; padding: 8px 10px; background: rgba(255,255,255,.05); border-bottom: 1px solid rgba(255,255,255,.08); }
